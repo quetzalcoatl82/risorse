@@ -1,1 +1,4 @@
 outlook.live.com##div[data-focuszone-id] + div,div[data-focuszone-id] + div,div[data-app-section="MessageList"] div.full:style(display: none;)
+! Hacker News: darkmode
+news.ycombinator.com##:matches-media((prefers-color-scheme: dark)) html:style(filter: invert(1) hue-rotate(180deg);background: #fff;)
+news.ycombinator.com##:matches-media((min-width: 992px)) html:style(zoom: 1.25; /* or even 1.5 */)
